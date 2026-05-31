@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="size_img_avatar">64dp</dimen>
+    <dimen name="common_paddin_large">32dp</dimen>
+    <dimen name="common_padding_normal_default">32dp</dimen>
+</resources>

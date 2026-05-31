@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">JC Navigation App</string>
+    <string name="required">Requerido</string>
+    <string name="courses_ant_author">Made By</string>
+    <string name="nav_home">Pantalla de Inicio</string>
+    <string name="nav_account">Pantalla de Perfil</string>
+    <string name="explore_home">Pantalla de Exploración</string>
+    <string name="show_bottom_sheet">Mostrar</string>
+    <string name="hint_email_name">Email:</string>
+    <string name="hint_password_name">Password:</string>
+    <string name="hint_name_button_login">INICIAR SESION</string>
+    <string name="hint_name_button_register">REGISTRAR</string>
+    <string name="users_title_window">USUARIOS</string>
+</resources>
