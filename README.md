@@ -1,4 +1,5 @@
 # JC Navigation App
+<img width="1254" height="1254" alt="navigation" src="https://github.com/user-attachments/assets/908db03e-6ae7-4a74-a95f-b413080f4cdc" />
 
 Proyecto Android educativo desarrollado con Kotlin y Jetpack Compose para practicar distintos patrones de navegacion en una aplicacion moderna.
 
